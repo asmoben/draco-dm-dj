@@ -1,0 +1,31 @@
+{
+  "id": "draco-dm-dj",
+  "title": "Draco DM DJ",
+  "description": "Akai/MPC-style Dungeon Master DJ sampler for Foundry VTT playlists, folders, soundboards, preset banks, and scanned audio libraries.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "OpenAI / Draco custom module draft"
+    }
+  ],
+  "compatibility": {
+    "minimum": "12",
+    "verified": "14.360"
+  },
+  "esmodules": [
+    "scripts/draco-dm-dj.js"
+  ],
+  "styles": [
+    "styles/draco-dm-dj.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "url": "",
+  "manifest": "",
+  "download": ""
+}

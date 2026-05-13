@@ -1,0 +1,10 @@
+{
+  "DRACODJ.title": "Draco DM DJ",
+  "DRACODJ.open": "Open Draco DM DJ",
+  "DRACODJ.settings.libraryPaths.name": "Draco DM DJ audio library folders",
+  "DRACODJ.settings.libraryPaths.hint": "One Data-source folder per line. The scanner searches these folders recursively for audio files. Examples: audio, sounds, moulinette/sounds.",
+  "DRACODJ.settings.playToPlayers.name": "Broadcast file pads to players",
+  "DRACODJ.settings.playToPlayers.hint": "When enabled, file/sample pads play on all connected clients via a Draco DM DJ socket. Disable for GM-only previewing.",
+  "DRACODJ.settings.scanDepth.name": "Scanner recursion depth",
+  "DRACODJ.settings.scanDepth.hint": "Maximum folder depth for FilePicker audio scanning. Increase only if your library is deeply nested."
+}
